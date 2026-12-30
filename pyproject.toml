@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadsketch-db"
+version = "0.1.0"
+description = "Dealerless 0.75-bit/AND private three-party computation, diagonal polarization for finite-field/CLMUL arithmetic, Pure-XOR linear IBLT sparse set intersection, and 960-byte dyadic parity cardinality sketches over parity-coded storage."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jouni Helminen" }]
+keywords = [
+    "mpc",
+    "three-party-computation",
+    "raid-5",
+    "parity-coded-storage",
+    "finite-fields",
+    "iblt",
+    "set-intersection",
+    "cardinality-estimation",
+    "linear-sketches",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Database",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/jounih/quadsketch-db"
+Repository = "https://github.com/jounih/quadsketch-db"
+Paper = "https://hexagonmath.org/abs/2612.12534"
+Zenodo = "https://doi.org/10.5281/zenodo.25803418"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["quadsketch_db*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
