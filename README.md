@@ -154,3 +154,5 @@ assert est.client_bytes_per_shard == 960
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+Contact: jouni@helminen.co
